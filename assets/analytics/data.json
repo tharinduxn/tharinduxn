@@ -1,20 +1,15 @@
 {
   "username": "tharinduxn",
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "public_repositories": 14,
   "stars": 6,
   "followers": 23,
-  "contributions": 487,
+  "contributions": 502,
   "current_streak": 0,
   "longest_streak_365_days": 7,
-  "active_days_365": 74,
-  "active_days_30": 2,
+  "active_days_365": 75,
+  "active_days_30": 3,
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-01",
       "count": 0,
@@ -1772,12 +1767,12 @@
     },
     {
       "date": "2026-11-17",
-      "count": 0,
-      "level": 0
+      "count": 13,
+      "level": 3
     },
     {
       "date": "2026-11-18",
-      "count": 1,
+      "count": 3,
       "level": 1
     },
     {
@@ -1832,6 +1827,11 @@
     },
     {
       "date": "2026-11-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-30",
       "count": 0,
       "level": 0
     }
