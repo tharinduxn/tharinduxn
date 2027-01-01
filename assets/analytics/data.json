@@ -1,6 +1,6 @@
 {
   "username": "tharinduxn",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "public_repositories": 14,
   "stars": 6,
   "followers": 24,
@@ -10,11 +10,6 @@
   "active_days_365": 76,
   "active_days_30": 8,
   "days": [
-    {
-      "date": "2026-01-01",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2026-01-02",
       "count": 0,
@@ -1832,6 +1827,11 @@
     },
     {
       "date": "2026-12-31",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2027-01-01",
       "count": 0,
       "level": 0
     }
